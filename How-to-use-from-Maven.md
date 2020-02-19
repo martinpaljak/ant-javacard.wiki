@@ -1,4 +1,3 @@
-# ant-javacard with Maven
 With [`maven-antrun-plugin`](https://maven.apache.org/plugins/maven-antrun-plugin/) in your `<build>..</build>` section:
 ```xml
             <plugin>
