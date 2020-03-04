@@ -1,3 +1,5 @@
+**The recommended JDK for all-purpose JavaCard development is JDK-8**. For modern work (JavaCard 3) JDK-11 can be used.
+
 | JavaCard kit | Converter can convert (up to) | Supports |
 | ------------ | ----------- | --- |
 | 2.1.1        | 1.2         | JDK-8         |
