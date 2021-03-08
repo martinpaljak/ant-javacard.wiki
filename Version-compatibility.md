@@ -1,21 +1,8 @@
 **The recommended JDK for all-purpose JavaCard development (including JavaCard 2) is JDK-8**. For modern work (JavaCard 3) JDK-11 LTS can be used.
 
-The version is class file major version mapping against major JDK releases
+The supported class file major version mapping against major JDK releases is as follows:
 
-
-    Java 1.2 uses major version 46
-    Java 1.3 uses major version 47
-    Java 1.4 uses major version 48
-    Java 5 uses major version 49
-    Java 6 uses major version 50
-    Java 7 uses major version 51
-    Java 8 uses major version 52
-    Java 9 uses major version 53
-    Java 10 uses major version 54
-    Java 11 uses major version 55
-
-
-| JavaCard kit | Converter can convert (up to) | Supports |
+| JavaCard Kit | Converter can convert (up to) | Supported JDK-s |
 | ------------ | ----------- | --- |
 | 2.1.1        | 1.2 (46)    | JDK-8         |
 | 2.1.2        | 1.2         | JDK-8         |
