@@ -9,9 +9,9 @@
 | 3.0.1        | 1.6         | JDK-8, JDK-11 |
 | 3.0.4        | 1.6         | JDK-8, JDK-11 |
 | 3.0.5        | 1.6         | JDK-8, JDK-11 |
-| 3.1.0        | 1.7         | JDK-8, JDK-11, JDK-13 |
+| 3.1.0        | 1.7         | JDK-8, JDK-11, JDK-next |
 
 - JDK-8 minimum target version is 1.2
 - JDK-11 minimum target version is 1.6 (supports JC 3.0.x)
-- JDK-13 minimum target version is 1.7 (supports JC 3.1.x)
+- JDK-next minimum target version is 1.7 (supports JC 3.1.x)
 - JC 3.1.0 includes new export files for 3.0.4 and 3.0.5
