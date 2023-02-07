@@ -1,6 +1,9 @@
-**The recommended JDK for all-purpose JavaCard development (including JavaCard 2) is JDK-8**. For modern work (JavaCard 3) JDK-11 LTS can be used. For new projects targeting new JavaCards (3.0.4+) JDK-17 LTS should be used.
+### The recommended JDK for business use (JavaCard 3+) is JDK-11
+> For legacy JavaCard work (including JavaCard 2.X.X) JDK-8 is required. 
 
-See also end of life dates: https://endoflife.date/java
+For new projects targeting new JavaCards (3.0.4+) JDK-17 should be used.
+
+See also end of life dates: https://endoflife.date/java This project is only tested with LTS and latest development JDK. Only LTS versions are supported.
 
 The supported class file major version mapping against major JDK releases is as follows:
 
