@@ -13,7 +13,7 @@ The supported class file major version mapping against major JDK releases is as 
 | 3.0.1        | 1.6 (50)    | JDK-8, JDK-11 |
 | 3.0.4        | 1.6         | JDK-8, JDK-11 |
 | 3.0.5        | 1.6         | JDK-8, JDK-11 |
-| 3.1.0        | 1.7 (51)    | JDK-8, JDK-11, JDK-17 |
+| 3.1.0        | 1.7 (51)    | JDK-8, JDK-11, JDK-17, JDK-19|
 
 - JDK-8 minimum target version is 1.2
 - JDK-11 minimum target version is 1.6 (supports JC 3.0.x)
