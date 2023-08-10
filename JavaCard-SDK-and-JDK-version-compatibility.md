@@ -23,4 +23,4 @@ The supported [Java class file version](https://en.wikipedia.org/wiki/Java_class
 - JDK-11 (_55_) minimum target version is 1.6 (supports JC 3.0.x), end-of-life is **2026**
 - JDK-17 (_61_) minimum target version is 1.7 (supports JC 3.1.x), end-of-life is **2029**
 - **JDK-20 minimum target version is 1.8 (thus does NOT support any JC kit)**
-- _JC kit 3.1.0 includes new (2.3) format export files for 3.0.4 and 3.0.5_
+- _JC kit 3.1.0 includes new (v2.3) format export files for 3.0.4 and 3.0.5_
