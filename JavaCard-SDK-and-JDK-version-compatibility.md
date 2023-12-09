@@ -1,7 +1,7 @@
 ### The recommended JDK for business use (JavaCard 3+) is JDK-11
 > For legacy JavaCard work (including JavaCard 2.X.X) JDK-8 is required. 
 
-For new projects targeting new JavaCards (3.0.4+) JDK-17 _should_ be used.
+For new projects targeting new JavaCards (3.0.4+) JDK-17 _should_ be used. JDK-21 is **not** supported.
 
 
 See also end of life dates: https://endoflife.date/java This project is only tested with LTS and latest development JDK. Only LTS versions are supported. JDK-20 minimal target is 8, thus it is NOT usable with ant-javacard. Latest supported JDK is latest LTS, JDK-17.
@@ -22,5 +22,5 @@ The supported [Java class file version](https://en.wikipedia.org/wiki/Java_class
 - JDK-8 (_52_) minimum target version is 1.2, end-of-life is **2030**
 - JDK-11 (_55_) minimum target version is 1.6 (supports JC 3.0.x), end-of-life is **2026**
 - JDK-17 (_61_) minimum target version is 1.7 (supports JC 3.1.x), end-of-life is **2029**
-- **JDK-20 minimum target version is 1.8 (thus does NOT support any JC kit)**
+- **JDK-21 minimum target version is 1.8 (thus does NOT support any JC kit)**
 - _JC kit 3.1.0 includes new (v2.3) format export files for 3.0.4 and 3.0.5_
