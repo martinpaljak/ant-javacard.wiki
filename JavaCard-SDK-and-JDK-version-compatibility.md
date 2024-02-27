@@ -5,6 +5,8 @@ For new projects targeting new JavaCards (3.0.4+) JDK-17 _should_ be used.
 
 See also end of life dates: https://endoflife.date/java. This project is only tested with LTS JDK-s. JDK-21 minimal target is 8, thus it is NOT usable with ant-javacard. Latest supported LTS JDK is JDK-17.
 
+> Remember to set `$JAVA_HOME` to point to the right JDK!
+
 The supported [Java class file version](https://en.wikipedia.org/wiki/Java_class_file) mapping against major JDK releases is as follows (_italics_ is class file version) :
 
 | JavaCard Kit | Converter can convert (up to) | Supported JDK-s |
@@ -17,9 +19,11 @@ The supported [Java class file version](https://en.wikipedia.org/wiki/Java_class
 | 3.0.4        | 1.6           | JDK-8, JDK-11 |
 | 3.0.5        | 1.6           | JDK-8, JDK-11 |
 | 3.1.0        | 1.7 (_51_)    | JDK-8, JDK-11, JDK-17 |
+| 3.2.0        | 1.7 (_51_)    | JDK-8, JDK-11, JDK-17 |
 
 - JDK-8 (_52_) minimum target version is 1.2, end-of-life is **2030**
 - JDK-11 (_55_) minimum target version is 1.6 (supports JC 3.0.x), end-of-life is **2026**
 - JDK-17 (_61_) minimum target version is 1.7 (supports JC 3.1.x), end-of-life is **2029**
 - **JDK-21 minimum target version is 1.8 (thus does NOT support any JC kit)**
 - _JC kit 3.1.0 includes new (v2.3) format export files for 3.0.4 and 3.0.5_
+- _JC kit 3.2.0 includes new (v2.3) format export files for 3.0.4, 3.0.5 and 3.1.0_
