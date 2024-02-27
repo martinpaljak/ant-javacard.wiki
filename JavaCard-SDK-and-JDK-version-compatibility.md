@@ -5,7 +5,7 @@ For new projects targeting new JavaCards (3.0.4+) JDK-17 _should_ be used.
 
 See also end of life dates: https://endoflife.date/java. This project is only tested with LTS JDK-s. JDK-21 minimal target is 8, thus it is NOT usable with ant-javacard. Latest supported LTS JDK is JDK-17.
 
-> Remember to set `$JAVA_HOME` to point to the right JDK!
+> **Remember to set `$JAVA_HOME` to point to the right JDK!**
 
 The supported [Java class file version](https://en.wikipedia.org/wiki/Java_class_file) mapping against major JDK releases is as follows (_italics_ is class file version) :
 
