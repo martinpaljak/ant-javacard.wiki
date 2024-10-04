@@ -1,5 +1,5 @@
 ### The recommended JDK for business use (JavaCard 3+) is JDK-11
-> For legacy JavaCard work (using JavaCard 2.X.X SDK-s as `jckit`/`$JC_HOME`) JDK-8 is _required_. 
+> For legacy JavaCard work (using JavaCard 2.X.X SDK-s as `jckit`/`$JC_HOME` OR targeting JavaCard 2.1.X) JDK-8 is _required_. 
 
 > [!TIP]
 > For new projects targeting modern JavaCards (3.0.4+) JDK-17 _should_ be used.
