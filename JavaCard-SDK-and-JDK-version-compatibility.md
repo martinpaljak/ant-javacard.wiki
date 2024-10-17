@@ -1,6 +1,6 @@
 
 > [!NOTE]
-> **The recommended JDK for business use (JavaCard 2.2.X and 3+) is JDK-11**
+> **The RECOMMENDED JDK for business use (JavaCard 2.2.X and 3+) is JDK-11**
 
 > [!TIP]
 > For new projects targeting modern JavaCards (3.0.4+) JDK-17 SHOULD be used.
