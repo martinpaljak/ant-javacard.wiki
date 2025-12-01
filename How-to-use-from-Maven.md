@@ -2,7 +2,7 @@ With [`maven-antrun-plugin`](https://maven.apache.org/plugins/maven-antrun-plugi
 ```xml
 <plugin>
     <artifactId>maven-antrun-plugin</artifactId>
-    <version>3.1.0</version>
+    <version>3.2.0</version>
     <executions>
         <execution>
             <phase>package</phase>
