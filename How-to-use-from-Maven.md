@@ -1,4 +1,4 @@
-With [`maven-antrun-plugin`](https://maven.apache.org/plugins/maven-antrun-plugin/) in your `<build>..</build>` section:
+Trigger ant-javacard from Maven using [`maven-antrun-plugin`](https://maven.apache.org/plugins/maven-antrun-plugin/) in your `<build>..</build>` section:
 ```xml
 <plugin>
     <artifactId>maven-antrun-plugin</artifactId>
