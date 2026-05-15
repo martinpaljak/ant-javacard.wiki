@@ -29,14 +29,17 @@ The supported [Java class file version](https://en.wikipedia.org/wiki/Java_class
 | 3.1.0        | 1.7 (_51_)    | JDK-8, JDK-11, JDK-17 |
 | 3.2.0 (24.0) | 1.7           | JDK-8, JDK-11, JDK-17 |
 | 3.2.0 (24.1) | 1.7           | JDK-11, JDK-17 |
-| 3.2.0 (25.0) | 10 (_54_)     | JDK-8, JDK-11, JDK-17, JDK-21 |
+| 3.2.0 (25.0) | 10 (_54_)     | JDK-8, JDK-11, JDK-17, JDK-21, JDK-25 |
+| 3.2.0 (25.1) | 10            | JDK-8, JDK-11, JDK-17, JDK-21, JDK-25 |
+| 3.2.0 (26.0) | 10            | JDK-8, JDK-11, JDK-17, JDK-21, JDK-25 |
 
 ## Notes
 
 - JDK-8 (_52_) minimum target version is 1.2, end-of-life is **2030**
 - JDK-11 (_55_) minimum target version is 1.6 (supports JC 3.0.x), end-of-life is **2026**
 - JDK-17 (_61_) minimum target version is 1.7 (supports JC 3.1.x), end-of-life is **2029**
-- JDK-21 minimum target version is 1.8 and is only supported with 3.2.0 u2 (25.0)
+- JDK-21 (_65_) minimum target version is 1.8 and is only supported with 3.2.0 u2 (25.0) onwards
+- JDK-25 (_69_) minimum target version is 1.8 and is only supported with 3.2.0 u2 (25.0) onwards
 - _JC kit 3.1.0 includes new (v2.3) format export files for 3.0.4 and 3.0.5_
 - _JC kit 3.2.0 includes new (v2.3) format export files for 3.0.4, 3.0.5 and 3.1.0_
 - **JC kit 3.2.0 u1 (24.1) requires JDK-11 or JDK-17 to run, but 25.0 again supports JDK-8 and adds support for JDK-21**
