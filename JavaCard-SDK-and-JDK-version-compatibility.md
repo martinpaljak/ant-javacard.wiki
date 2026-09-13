@@ -43,7 +43,6 @@ takes. v24.1 is the only SDK whose own tools are too new for JDK-8.
 - JDK-17 (_61_) minimum target version is 1.7 (supports JC SDK v3.0.5u4 and later), end-of-life is **2029**
 - JDK-21 (_65_) minimum target version is 1.8 and is only supported with v25.0 onwards
 - JDK-25 (_69_) minimum target version is 1.8 and is only supported with v25.0 onwards
-- _JC SDK v3.1.0 includes new (v2.3) format export files for 3.0.4 and 3.0.5_
-- _JC SDK v24.0 and later include new (v2.3) format export files for 3.0.4, 3.0.5 and 3.1.0_
+- _JC SDK v3.1.0 and later includes new (v2.3) format export files for 3.0.4 and later_ target API-s
 - **JC SDK v24.1 requires JDK-11 or JDK-17 to run, but v25.0 again supports JDK-8 and adds support for JDK-21 and JDK-25**
-- _the converter of v25.0 and later accepts class file version 10: ant-javacard compiles with `-source`/`-target` 10 on JDK-11 and later, 1.8 on JDK-8_
+- _the converter of v25.0 and later accepts class file version 10: ant-javacard compiles with `-source`/`-target` 10 (`var` support) on JDK-11 and later, 1.8 on JDK-8_
